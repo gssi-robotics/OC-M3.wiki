@@ -33,16 +33,16 @@ C = {c | e_j-[:REQ]->c, ro_b-[:HAS]->c, and ro_a does not provide c}
 | Same objective | All three events connect to the same `o` through `CORR` |
 | Return structure `A-B-A` | `e_i` and `e_k` correlate to `ro_a`; `e_j` correlates to `ro_b`; `ro_a <> ro_b` |
 | Intermediate requirement | `(e_j)-[:REQ]->(c)` |
-| Intermediate robot provides all Task requirements | Guaranteed by the feasible-allocation/import invariant; the occurrence query directly matches `(ro_b)-[:HAS]->(c)` for each explaining capability only |
+| Intermediate robot provides the explaining capability | `(ro_b)-[:HAS]->(c)`; feasibility of the complete Task requirement set is an execution-log invariant |
 | Returning robot lacks capability | `NOT (ro_a)-[:HAS]->(c)` |
 | Non-empty capability evidence | `collect(DISTINCT c)` followed by `size(...) > 0` |
 | Task-only semantics | `e_i.Type`, `e_j.Type`, and `e_k.Type` are all `Task` |
 
-## Feasibility assumption
+## Feasibility invariant
 
-There is one deliberate paper-to-query assumption. The formal definition includes `requirements(e_j) subset capabilities(ro_b)`. The Cypher occurrence query does not independently reject an event when `ro_b` lacks a different required capability; it relies on the generator and imported execution log to guarantee that a robot executes only feasible tasks. It directly verifies only the non-empty explaining set `C`.
+The execution model assumes that a robot can execute a Task only when it satisfies the Task requirements. Therefore, observing `ro_b` as the executor of `e_j` already establishes `requirements(e_j) subset capabilities(ro_b)`. The occurrence query does not repeat that feasibility check; it retrieves the capability evidence that explains why the returning robot could not execute the intermediate Task.
 
-Validate that assumption before reproducing the counts:
+The following query validates the execution-log invariant independently:
 
 ```cypher
 MATCH (event:Event {Type:'Task'})-[:CORR]->(robot:Entity {type:'Robot'})
@@ -54,7 +54,7 @@ RETURN event.event_id AS event,
 ORDER BY event, missingCapability;
 ```
 
-The expected result is zero rows. Non-zero rows mean that the implementation result is not equivalent to the complete paper condition until the input or query is corrected.
+The expected result is zero rows. Non-zero rows indicate inconsistent capability metadata and should be corrected at import or source-data level rather than silently changing the collaboration structure.
 
 ## Mission Segment-consistency guard
 

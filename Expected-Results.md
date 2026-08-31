@@ -8,35 +8,35 @@
 | Agriculture | Random Feasible | 23 | 27 | 17 | 6 | 3 | 4 |
 | Agriculture | Greedy Location-Based | 23 | 26 | 17 | 6 | 3 | 4 |
 | Agriculture | Greedy Capability-Preserving | 23 | 28 | 17 | 6 | 3 | 4 |
-| Cleaning | Random Feasible | 135 | 145 | 27 | 7 | 3 | 5 |
-| Cleaning | Greedy Location-Based | 135 | 126 | 27 | 7 | 3 | 5 |
-| Cleaning | Greedy Capability-Preserving | 135 | 151 | 27 | 7 | 3 | 5 |
-| Order Management | Random Feasible | 228 | 221 | 20 | 9 | 3 | 6 |
-| Order Management | Greedy Location-Based | 228 | 219 | 20 | 9 | 3 | 6 |
-| Order Management | Greedy Capability-Preserving | 228 | 219 | 20 | 9 | 3 | 6 |
+| Cleaning | Random Feasible | 135 | 145 | 39 | 7 | 3 | 5 |
+| Cleaning | Greedy Location-Based | 135 | 126 | 39 | 7 | 3 | 5 |
+| Cleaning | Greedy Capability-Preserving | 135 | 151 | 39 | 7 | 3 | 5 |
+| Order Management | Random Feasible | 228 | 221 | 43 | 9 | 3 | 6 |
+| Order Management | Greedy Location-Based | 228 | 219 | 43 | 9 | 3 | 6 |
+| Order Management | Greedy Capability-Preserving | 228 | 219 | 43 | 9 | 3 | 6 |
 
 ## Collaboration structures
 
 | Scenario | Allocation | Perspective | Handovers | Objective switches | Capability returns | Parallel collaborations |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Agriculture | Random Feasible | Mission | 6 | 0 | 0 | 0 |
+| Agriculture | Random Feasible | Mission | 2 | 0 | 0 | 0 |
 | Agriculture | Random Feasible | Segment | 8 | 9 | 0 | 26 |
-| Agriculture | Greedy Location-Based | Mission | 4 | 0 | 0 | 0 |
-| Agriculture | Greedy Location-Based | Segment | 9 | 9 | 0 | 28 |
-| Agriculture | Greedy Capability-Preserving | Mission | 6 | 0 | 0 | 0 |
-| Agriculture | Greedy Capability-Preserving | Segment | 10 | 10 | 0 | 27 |
-| Cleaning | Random Feasible | Mission | 126 | 18 | 3 | 0 |
-| Cleaning | Random Feasible | Segment | 104 | 106 | 14 | 139 |
-| Cleaning | Greedy Location-Based | Mission | 50 | 16 | 1 | 0 |
-| Cleaning | Greedy Location-Based | Segment | 86 | 92 | 10 | 139 |
-| Cleaning | Greedy Capability-Preserving | Mission | 126 | 16 | 6 | 0 |
-| Cleaning | Greedy Capability-Preserving | Segment | 114 | 116 | 16 | 139 |
-| Order Management | Random Feasible | Mission | 63 | 56 | 0 | 14 |
-| Order Management | Random Feasible | Segment | 68 | 69 | 11 | 40 |
-| Order Management | Greedy Location-Based | Mission | 66 | 79 | 1 | 27 |
-| Order Management | Greedy Location-Based | Segment | 61 | 63 | 14 | 40 |
-| Order Management | Greedy Capability-Preserving | Mission | 69 | 57 | 0 | 16 |
-| Order Management | Greedy Capability-Preserving | Segment | 73 | 72 | 9 | 40 |
+| Agriculture | Greedy Location-Based | Mission | 2 | 0 | 0 | 0 |
+| Agriculture | Greedy Location-Based | Segment | 8 | 8 | 0 | 28 |
+| Agriculture | Greedy Capability-Preserving | Mission | 1 | 0 | 3 | 0 |
+| Agriculture | Greedy Capability-Preserving | Segment | 9 | 9 | 0 | 26 |
+| Cleaning | Random Feasible | Mission | 20 | 18 | 3 | 0 |
+| Cleaning | Random Feasible | Segment | 95 | 109 | 13 | 139 |
+| Cleaning | Greedy Location-Based | Mission | 4 | 16 | 1 | 0 |
+| Cleaning | Greedy Location-Based | Segment | 74 | 92 | 8 | 139 |
+| Cleaning | Greedy Capability-Preserving | Mission | 11 | 16 | 6 | 0 |
+| Cleaning | Greedy Capability-Preserving | Segment | 103 | 117 | 16 | 139 |
+| Order Management | Random Feasible | Mission | 30 | 56 | 0 | 14 |
+| Order Management | Random Feasible | Segment | 56 | 79 | 2 | 40 |
+| Order Management | Greedy Location-Based | Mission | 44 | 79 | 1 | 27 |
+| Order Management | Greedy Location-Based | Segment | 56 | 79 | 2 | 18 |
+| Order Management | Greedy Capability-Preserving | Mission | 28 | 57 | 0 | 16 |
+| Order Management | Greedy Capability-Preserving | Segment | 56 | 79 | 4 | 40 |
 
 ## Interpretation checks
 

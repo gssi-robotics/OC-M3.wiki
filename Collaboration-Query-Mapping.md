@@ -2,6 +2,8 @@
 
 Every collaboration structure defined in Section 5 of the paper maps to one authoritative occurrence-query entry point in `CollaborationPatternCypher`.
 
+For the complete executable Cypher, including both Mission and Segment variants without abbreviated blocks, use the [Collaboration Structure Cypher Catalogue](Collaboration-Structure-Cypher-Catalogue).
+
 ## One-to-one mapping
 
 | Structure definition | Query method | Mission invocation | Segment invocation | Occurrence tuple |

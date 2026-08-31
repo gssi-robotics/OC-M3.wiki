@@ -8,8 +8,9 @@ OC-M3 is the supporting implementation for the journal submission **Object-Centr
 1. Read the [Reproduction Guide](Reproduction-Guide) to construct the EKGs and export the results.
 2. Use the [EKG Data Model](EKG-Data-Model) to verify labels, properties, and relationships.
 3. Consult the [Collaboration Query Mapping](Collaboration-Query-Mapping) for the one-to-one paper-to-Cypher mapping.
-4. Use [Analytical Indicators](Analytical-Indicators) to map paper formulas to diagnostic query methods.
-5. Compare a reproduced run with [Expected Results](Expected-Results).
+4. Open the [Complete Cypher Catalogue](Collaboration-Structure-Cypher-Catalogue) for all eight executable occurrence queries in one document.
+5. Use [Analytical Indicators](Analytical-Indicators) to map paper formulas to diagnostic query methods.
+6. Compare a reproduced run with [Expected Results](Expected-Results).
 
 ## Collaboration structures
 
